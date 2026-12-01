@@ -5,5 +5,5 @@ def format_greeting(name, excited=False):
         raise ValueError("name must not be empty")
     #return f"Hello, {name}."
 
-    ending = "!" if excited else "."
-    return f"Hello, {name}{ending}"
+    #ending = "!" if excited else "."
+    #return f"Hello, {name}{ending}"
